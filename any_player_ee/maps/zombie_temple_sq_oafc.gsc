@@ -384,6 +384,8 @@ oafc_trigger_thread(tiles, set)
 								if ( solo )
 									level._picked_tile2 = level._picked_tile1;
 
+								solo = undefined;
+
 								if(level._picked_tile1.tile == level._picked_tile2.tile)
 								{
 									level._picked_tile1 playsound( "evt_sq_oafc_glyph_correct" );
@@ -485,6 +487,7 @@ oafc_trigger_thread(tiles, set)
 
 					if(set == 1)
 					{
+						solo = undefined;
 						level._picked_tile1 = undefined;
 					}
 					else

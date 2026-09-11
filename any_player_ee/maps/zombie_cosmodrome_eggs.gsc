@@ -445,6 +445,8 @@ switch_watcher()
 			wait( 0.05 );
 		}
 
+		curr_value = undefined;
+
 		// All buttons were not pressed.  Check pressed if you want to know how many
 		//	were pressed this time.
 		switch( pressed )
