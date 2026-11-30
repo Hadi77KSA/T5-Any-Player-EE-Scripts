@@ -5,19 +5,9 @@ init_func()
 		case "zombie_cosmodrome":
 		case "zombie_temple":
 		case "zombie_moon":
-			thread onPlayerConnect();
+			maps\_utility::OnPlayerConnect_Callback( ::msg );
 			maps\_utility::OnSaveRestored_Callback( ::on_save_restored );
 			break;
-	}
-}
-
-onPlayerConnect()
-{
-	for (;;)
-	{
-		level waittill( "connected", player );
-		player thread msg();
-		player = undefined;
 	}
 }
 

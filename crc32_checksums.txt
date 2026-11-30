@@ -1,5 +1,6 @@
-any_player_ee_sr\maps\zombie_cosmodrome_eggs.gsc
-- 0x1ED9D10E (v2.3.0–current)
+any_player_ee\maps\zombie_cosmodrome_eggs.gsc
+- 0xC99D20BE (v2.3.2–current)
+- 0x1ED9D10E (v2.3.0–v2.3.1)
 - 0x64FFF937 (v2.2.0)
 - 0xA987EBE2
 - 0x8740A8FA (v2.0.5–v2.1.0)
@@ -9,13 +10,13 @@ any_player_ee_sr\maps\zombie_cosmodrome_eggs.gsc
 - 0x75078966 (v2.0)
 - 0x87AF2C99 (before v2.0)
 
-any_player_ee_sr\maps\zombie_moon.gsc
+any_player_ee\maps\zombie_moon.gsc
 - 0x6FCB4DBB (v2.3.0–current)
 
-any_player_ee_sr\maps\zombie_moon_sq.gsc
+any_player_ee\maps\zombie_moon_sq.gsc
 - 0x6707908A (v2.3.0–current)
 
-any_player_ee_sr\maps\zombie_temple_sq.gsc
+any_player_ee\maps\zombie_temple_sq.gsc
 - 0xC74B3004 (v2.3.0–current)
 - 0x6FFCA4D6 (v2.2.0)
 - 0x1F4662A1
@@ -24,7 +25,7 @@ any_player_ee_sr\maps\zombie_temple_sq.gsc
 - 0x87FEA21D
 - 0xC7C6112E (v2.0–v2.0.2)
 
-any_player_ee_sr\maps\zombie_temple_sq_dgcwf.gsc
+any_player_ee\maps\zombie_temple_sq_dgcwf.gsc
 - 0xA1E4DDBA (v2.3.1–current)
 - 0x1D396CFE (v2.3.0)
 - 0x64B62C34 (v2.2.0)
@@ -33,18 +34,23 @@ any_player_ee_sr\maps\zombie_temple_sq_dgcwf.gsc
 - 0x79B9C52E (v2.0–v2.0.3)
 - 0x98078B35
 
-any_player_ee_sr\maps\zombie_temple_sq_oafc.gsc
-- 0xFC6C24F1 (v2.3.0–current)
+any_player_ee\maps\zombie_temple_sq_oafc.gsc
+- 0x16118C69 (v2.3.2–current)
+- 0xFC6C24F1 (v2.3.0–v2.3.1)
 - 0x96C7FE9A (v2.2.0)
 - 0xA940A0A6
 - 0x1A3BE8B9 (v2.0.1–v2.1.0)
 - 0x2DD794FD
 - 0xC836F0CE (v2.0)
 
-any_player_ee_sr\scripts\sp\any_player_ee.gsc
-- 0x45FE7915 (v2.3.0–current)
+any_player_ee\scripts\sp\any_player_ee.gsc
+- 0x32ED2646 (v2.3.2–current)
+- 0x45FE7915 (v2.3.0–v2.3.1)
 
-any_player_ee_sr\scripts\sp\any_player_ee_start_message.gsc
+any_player_ee\scripts\sp\pluto_sys.gsc
+- 0x2D81A0F9 (v2.2.0–current)
+
+any_player_ee\scripts\sp\any_player_ee_start_message.gsc
 - 0xA1987CF8 (v2.2.0)
 - 0x2C3F6655 (v2.0.5–v2.1.0)
 - 0xC36742AA (v2.0.4)
@@ -52,6 +58,3 @@ any_player_ee_sr\scripts\sp\any_player_ee_start_message.gsc
 - 0xDB04315B
 - 0x17078542 (v2.0–v2.0.1)
 - 0x584E172D (before v2.0)
-
-any_player_ee_sr\scripts\sp\pluto_sys.gsc
-- 0x2D81A0F9 (v2.2.0–current)
